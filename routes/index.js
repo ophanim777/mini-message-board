@@ -49,3 +49,5 @@ router.get("/message/:id", (req, res) => {
 
   res.render("message", { message });
 });
+
+module.exports = router;
