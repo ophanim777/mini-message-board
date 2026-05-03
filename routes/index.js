@@ -14,3 +14,11 @@ const messages = [
     added: new Date()
   }
 ];
+
+
+router.get("/", (req, res) => {
+  res.render("index", {
+    title: "Mini Messageboard",
+    messages: messages
+  });
+});
