@@ -30,5 +30,6 @@ router.get("/new", (req, res) => {
 
 
 router.post("/new", (req, res) => {
-    
+    const messageText = req.body.messageText;
+    const messageUser = req.body.messageUser;
 })
