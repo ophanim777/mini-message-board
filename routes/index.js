@@ -41,3 +41,11 @@ router.post("/new", (req, res) => {
 
     res.redirect("/");
 })
+
+
+router.get("/message/:id", (req, res) => {
+  const id = req.params.id;
+  const message = messages[id];
+
+  res.render("message", { message });
+});
