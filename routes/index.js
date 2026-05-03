@@ -38,4 +38,6 @@ router.post("/new", (req, res) => {
     user: messageUser,
     added: new Date()
     })
+
+    res.redirect("/");
 })
